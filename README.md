@@ -1,6 +1,6 @@
 # Bookshelf App Starter Project
 
-Ini adalah starter project untuk siswa yang sedang mengerjakan tugas akhir kelas Belajar Membuat Front-End Web untuk Pemula.
+Ini adalah project untuk Lowfidelity yang sedang dikerjakan sebagai tugas akhir kelas Belajar Membuat Front-End Web untuk Pemula.
 
 ## Ketentuan Pengerjaan Tugas
 
